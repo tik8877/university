@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор идеального веса</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Калькулятор идеального веса</h1>
+    
+    <form id="weightForm">
+        <div class="form-group">
+            <label>Пол:</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="man" name="sex" value="man" checked>
+                    <label for="man">Мужчина</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="woman" name="sex" value="woman">
+                    <label for="woman">Женщина</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="height">Рост (см):</label>
+            <input type="range" id="height" name="height" min="140" max="220" value="170">
+            <span id="heightValue" class="height-value">170</span>
+        </div>
+        
+        <button type="button" id="calculateBtn">Идеальный вес</button>
+    </form>
+    
+    <div id="result"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|c:\\users\\tigra\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\windowsformsapp2\\windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0440\u044B\u043D\u043E\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0440\u044B\u043D\u043E\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0430\u043A\u0442\u0438\u0432\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0430\u043A\u0442\u0438\u0432\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0444\u043E\u043D\u0434\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0440\u044B\u043D\u043E\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0440\u044B\u043D\u043E\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\windowsformsapp2\\\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972F5152-FBE0-4C65-BA1B-1C09D1FE2870}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T23:00:15.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp2\\\u043E\u0431\u0449\u0430\u044F\u0441\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:59:59.713Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.Designer.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:57:30.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:54:24.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs [Design]",
+              "RelativeToolTip": "..\\..\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0444\u043E\u043D\u0434\u044B_\u0438_\u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0438\u0435.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:54:08.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:46:03.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs [Design]",
+              "RelativeToolTip": "..\\..\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u043F\u043E\u0440\u0442\u0444\u0435\u043B\u044C.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:45:50.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "\u0420\u044B\u043D\u043E\u043A.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:40:16.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u0420\u044B\u043D\u043E\u043A.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0420\u044B\u043D\u043E\u043A.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:40:04.092Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "\u0410\u043A\u0442\u0438\u0432\u044B.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0410\u043A\u0442\u0438\u0432\u044B.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0410\u043A\u0442\u0438\u0432\u044B.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0410\u043A\u0442\u0438\u0432\u044B.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0410\u043A\u0442\u0438\u0432\u044B.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:46:01.029Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "\u0424\u043E\u043D\u0434\u044B.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:37:41.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "\u0424\u043E\u043D\u0434\u044B.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs [Design]",
+              "RelativeToolTip": "..\\..\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0424\u043E\u043D\u0434\u044B.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:36:40.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:25:08.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs [Design]",
+              "RelativeToolTip": "..\\..\\\u043B\u0430\u0431 8\\WindowsFormsApp2\\WindowsFormsApp2\\\u0418\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u044B.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:24:08.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T08:39:55.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T08:39:51.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Form1.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp2\\Form1.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAqwKcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T08:39:36.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Form1.cs",
+              "ToolTip": "C:\\Users\\tigra\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043D\u043E\u0432\u044B\u0435\\\u0431\u0430\u0437\u0430 \u0434\u0430\u043D\u043D\u044B\u0445\\\u043B\u0430\u0431 8 9 10\\lab 8\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T10:57:13.996Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

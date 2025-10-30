@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка пользователя</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Введите ваш логин</h1>
+        <form id="loginForm">
+            <input type="text" id="username" name="username" placeholder="Ваш логин" required>
+            <div id="passwordContainer" style="display: none;">
+                <input type="password" id="password" name="password" placeholder="Ваш пароль">
+            </div>
+            <button type="submit" id="submitBtn">Проверить</button>
+        </form>
+        <div id="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

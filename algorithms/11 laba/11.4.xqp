@@ -1,0 +1,56 @@
+<objects>
+    <place x="125" y="200" n="0" value="1" name="П1"/>
+    <place x="500" y="100" n="1" value="0" name="П2"/>
+    <place x="500" y="300" n="2" value="0" name="П3"/>
+    <place x="550" y="450" n="3" value="0" name="Директор"/>
+    <place x="750" y="50" n="4" value="0" name="Заказчик"/>
+    <transition x="300" y="200" distr="0" priority="0" n="0" name="Отправка Д1 Д2">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="1" x="300" y="100" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="2" x="300" y="300" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="0" x="250" y="200" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="600" y="200" distr="0" priority="0" n="1" name="Отправка продукции">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="2" x="500" y="200" transition="1" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="1" x="575" y="100" transition="1" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="700" y="300" distr="0" priority="0" n="2" name="Отправка продукции">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="3" x="700" y="450" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="4" x="700" y="50" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="2" x="625" y="275" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="2" x="625" y="300" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="300" y="450" distr="0" priority="0" n="3" name="Отправка после подписания">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="0" x="125" y="450" transition="3" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="3" x="350" y="450" transition="3" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+</objects>
+<format_version major="1" minor="2"/>
+<global_options>
+    <transitions nonHolding="0"/>
+</global_options>

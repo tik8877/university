@@ -1,0 +1,270 @@
+/* Основные стили */
+body {
+    font-family: Georgia, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+/* Стили для блока "Гармошка" */
+.garmoshka {
+    width: 300px;
+    margin: 10px; /* Убираем лишние отступы */
+}
+
+/* Кнопка для каждого блока гармошки */
+.garmoshka button {
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #bc1515;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+/* Контент гармошки (по умолчанию скрыт) */
+.garmoshka-content {
+    display: none;
+    border: 1px solid #bf1515;
+    border-top: none;
+    background: #f1f1f1;
+    padding: 10px; /* Добавлено, чтобы элементы внутри блока не сливались с краем */
+    border-radius: 2px;
+    position: relative; /* Для правильного позиционирования блоков */
+}
+
+/* Показать блок */
+.garmoshka-content.open {
+    display: block;
+}
+
+/* Стили для даты и времени */
+.date-time {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0; /* Добавим отступы сверху и снизу для визуального отделения */
+}
+
+/* Стили для календаря */
+#calendar {
+    padding: 10px;
+}
+
+/* Сетка календаря */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+}
+
+/* Дни недели */
+.day-name {
+    font-weight: bold;
+}
+
+/* Выходные дни */
+.weekend {
+    color: red;
+}
+
+/* Сегодняшний день */
+.today {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+/* Убираем лишние отступы и выравниваем блоки по левому краю */
+.garmoshka {
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+
+/* Новый блок: Изменение объекта (основные стили для блока) */
+.change-object {
+    /*  Убрали эти стили.  Не нужны, когда мы динамически создаем блоки  */
+}
+
+/*  Стили для блоков, создаваемых динамически */
+.change-object-block {
+    width: 50px; /* Или другой размер, который вам нравится */
+    height: 50px; /*  */
+    background-color: #ffae00;
+    color: white;
+    text-align: center;
+    line-height: 50px; /*  */
+    margin: 5px; /* Расстояние между блоками */
+    display: inline-block; /* Блоки располагаются в строку */
+    border-radius: 5px;
+}
+/* Добавленные стили */
+.dynamic-element {
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dynamic-table {
+  border-collapse: collapse;
+  margin: 5px;
+}
+
+.dynamic-table th, .dynamic-table td {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+/*6*/
+
+/* Добавленные стили */
+.dynamic-element {
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dynamic-table {
+  border-collapse: collapse;
+  margin: 5px;
+}
+
+.dynamic-table th, .dynamic-table td {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+.swap-image {
+    width: 100px; /* Задайте желаемую ширину */
+    height: 100px; /*  */
+    margin: 10px;
+}
+
+.swap-image:hover {
+    cursor: pointer; /* Меняем курсор при наведении */
+}
+
+
+/*7*/
+/* Добавленные стили */
+.dynamic-element {
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dynamic-table {
+  border-collapse: collapse;
+  margin: 5px;
+}
+
+.dynamic-table th, .dynamic-table td {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+.swap-image {
+    width: 100px; /* Задайте желаемую ширину */
+    height: 100px; /*  */
+    margin: 10px;
+}
+
+.swap-image:hover {
+    cursor: pointer; /* Меняем курсор при наведении */
+}
+
+/* Стили для меню */
+#myMenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#myMenu li {
+    padding: 10px;
+    background-color: #f0f0f0;
+    margin-bottom: 2px;
+    cursor: pointer;
+    transition: opacity 0.5s ease; /* Плавное исчезновение */
+}
+
+/* Стили для сообщения */
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+/*8*/
+/* Добавленные стили */
+.dynamic-element {
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dynamic-table {
+  border-collapse: collapse;
+  margin: 5px;
+}
+
+.dynamic-table th, .dynamic-table td {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+.swap-image {
+    width: 100px; /* Задайте желаемую ширину */
+    height: 100px; /*  */
+    margin: 10px;
+}
+
+.swap-image:hover {
+    cursor: pointer; /* Меняем курсор при наведении */
+}
+
+/* Добавленные стили для 8-й гармошки */
+.image-container {
+    position: relative;
+    width: 300px; /* Увеличиваем ширину контейнера */
+    height: 225px; /* Увеличиваем высоту контейнера */
+    margin: 20px auto; /* Центрируем по горизонтали и добавляем отступы */
+    overflow: hidden; /* Важно: скрываем все, что выходит за границы контейнера */
+}
+
+#opacityImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.5s ease; /* Плавная анимация прозрачности */
+    z-index: 1; /* Убеждаемся, что изображение находится над текстом */
+}
+
+.text-behind {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(187, 12, 12); /* Цвет текста */
+    font-size: 24px; /* Увеличиваем размер текста */
+    font-weight: bold; /* Делаем текст жирным */
+    text-align: center;
+    z-index: 0; /* Помещаем текст под изображением */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Добавляем тень для лучшей читаемости */
+}

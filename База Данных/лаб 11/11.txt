@@ -1,0 +1,171 @@
+
+--1. Таблица логов:
+
+CREATE TABLE IF NOT EXISTS public."Отчётность_Лог"
+(
+    id SERIAL PRIMARY KEY,
+    действие TEXT NOT NULL,
+    report_id INTEGER,
+    found_id INTEGER,
+    дата DATE,
+    прибыль TEXT,
+    убыток TEXT,
+    комментарий TEXT,
+    тест TEXT,
+    дата_и_время TIMESTAMP DEFAULT now()
+);
+
+
+--2. Функция триггера:
+
+CREATE OR REPLACE FUNCTION public.log_insert_Отчётность()
+RETURNS TRIGGER AS $$
+BEGIN
+    INSERT INTO public."Отчётность_Лог"(
+        действие,
+        report_id,
+        found_id,
+        дата,
+        прибыль,
+        убыток,
+        комментарий,
+        тест
+    )
+    VALUES (
+        'INSERT',
+        NEW."ReportID",
+        NEW."FoundID",
+        NEW."Дата",
+        NEW."Прибыль",
+        NEW."Убыток",
+        NEW."Комментарий",
+        NEW."Тест"
+    );
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+
+--3. Сам триггер:
+
+DROP TRIGGER IF EXISTS trg_after_insert_Отчётность ON public."Отчётность";
+
+CREATE TRIGGER trg_after_insert_Отчётность
+AFTER INSERT
+ON public."Отчётность"
+FOR EACH ROW
+EXECUTE FUNCTION public.log_insert_Отчётность();
+
+
+--ПРОВЕРКА
+
+INSERT INTO public."Отчётность"("ReportID", "FoundID", "Дата", "Прибыль", "Убыток", "Комментарий", "Тест")
+VALUES (1, 1, '2025-05-02', '10000', '0', 'Первый отчёт', 'Тестовая строка');
+
+SELECT * FROM public."Отчётность_Лог"
+ORDER BY дата_и_время DESC;
+
+
+--
+
+
+
+
+
+--DDL--
+-- 1. Таблица для логов
+
+CREATE TABLE IF NOT EXISTS public."Отчётность_DDL_Лог"
+(
+    id SERIAL PRIMARY KEY,
+    команда TEXT NOT NULL,
+    объект TEXT NOT NULL,
+    дата_и_время TIMESTAMP DEFAULT now()
+);
+--2. Функция для DDL-триггера с фильтром
+
+CREATE OR REPLACE FUNCTION public.log_ddl_alter_table_Отчётность()
+RETURNS event_trigger
+LANGUAGE plpgsql
+AS $$
+DECLARE
+    obj RECORD;
+BEGIN
+    FOR obj IN SELECT * FROM pg_event_trigger_ddl_commands()
+    LOOP
+        IF obj.object_identity LIKE '%Отчётность%' THEN
+            INSERT INTO public."Отчётность_DDL_Лог"(команда, объект)
+            VALUES (obj.command_tag, obj.object_identity);
+        END IF;
+    END LOOP;
+END;
+$$;
+--3. DDL-триггер
+
+DROP EVENT TRIGGER IF EXISTS trg_ddl_alter_table_Отчётность;
+
+CREATE EVENT TRIGGER trg_ddl_alter_table_Отчётность
+ON ddl_command_end
+WHEN TAG IN ('ALTER TABLE')
+EXECUTE FUNCTION public.log_ddl_alter_table_Отчётность();
+
+--Проверка работы
+
+
+ALTER TABLE public."Отчётность" ADD COLUMN "Тест" text;
+
+SELECT * FROM public."Отчётность_DDL_Лог"
+ORDER BY дата_и_время DESC;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--DML ДЛЯ ИНВЕСТОРА 
+CREATE TABLE IF NOT EXISTS public."Инвестор_Лог_Изменений"
+(
+    id SERIAL PRIMARY KEY,
+    "Команда" TEXT NOT NULL,
+    "Объект" TEXT NOT NULL,
+    "Время" TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+CREATE OR REPLACE FUNCTION public.log_alter_table_investor()
+RETURNS EVENT TRIGGER AS $$
+DECLARE
+    obj record;
+BEGIN
+    FOR obj IN SELECT * FROM pg_event_trigger_ddl_commands()
+    LOOP
+        IF obj.command_tag = 'ALTER TABLE' AND obj.object_identity LIKE '%Инвестор%' THEN
+            INSERT INTO public."Инвестор_Лог_Изменений"("Команда", "Объект")
+            VALUES (obj.command_tag, obj.object_identity);
+        END IF;
+    END LOOP;
+END;
+$$ LANGUAGE plpgsql;
+
+
+CREATE EVENT TRIGGER trg_alter_table_investor
+ON ddl_command_end
+WHEN TAG IN ('ALTER TABLE')
+EXECUTE FUNCTION public.log_alter_table_investor();
+
+
+INSERT INTO public."Инвестор"("Фамилия", "Имя", email, "Телефон", "ДатаРегистрации")
+VALUES ('Иванов', 'Петр', 'ivanov@example.com', '+79998887766', '2024-05-01');
+-- ПРОВЕРКА: SELECT * FROM public."Инвестор_Лог_Добавлений";

@@ -1,0 +1,115 @@
+<objects>
+    <place x="475" y="300" n="0" value="1" name="H0"/>
+    <place x="225" y="400" n="1" value="1" name="D2"/>
+    <place x="375" y="550" n="2" value="0" name="H1"/>
+    <place x="625" y="475" n="3" value="0" name="D1"/>
+    <place x="75" y="600" n="4" value="0" name="s3"/>
+    <place x="525" y="650" n="5" value="0" name="D1 Подпись"/>
+    <place x="200" y="750" n="6" value="0" name="Акт"/>
+    <transition x="325" y="625" distr="0" priority="0" n="0" name="t15">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="6" x="250" y="650" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="2" x="375" y="650" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="2" x="350" y="600" transition="0" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="325" y="325" distr="0" priority="0" n="1" name="t1">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="0" x="300" y="200" transition="1" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="1" x="275" y="350" transition="1" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="0" x="375" y="300" transition="1" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="150" y="450" distr="0" priority="0" n="2" name="S2">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="0" x="250" y="150" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="1" x="100" y="325" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="4" x="25" y="450" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="1" x="175" y="425" transition="2" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="300" y="475" distr="0" priority="0" n="3" name="t5">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="2" x="375" y="475" transition="3" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="1" x="275" y="425" transition="3" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="1" x="200" y="500" transition="3" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="550" y="375" distr="0" priority="0" n="4" name="t11">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="3" x="625" y="375" transition="4" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="0" x="475" y="375" transition="4" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="0" x="550" y="300" transition="4" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="475" y="525" distr="0" priority="0" n="5" name="t12">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="5" x="525" y="525" transition="5" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="2" x="475" y="600" transition="5" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-tp place="2" x="450" y="625" transition="5" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="2" x="400" y="525" transition="5" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="3" x="425" y="475" transition="5" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="150" y="650" distr="0" priority="0" n="6" name="t14">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="6" x="200" y="650" transition="6" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="4" x="75" y="675" transition="6" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <transition x="775" y="825" distr="0" priority="0" n="7" name="ДЗ">
+        <distr_options value="0"/>
+    </transition>
+    <arc-tp place="0" x="775" y="25" transition="7" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-tp>
+    <arc-pt place="6" x="275" y="825" transition="7" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+    <arc-pt place="6" x="600" y="800" transition="7" distr="0" block="0" block_type="0">
+        <distr_options value="1"/>
+    </arc-pt>
+</objects>
+<format_version major="1" minor="2"/>
+<global_options>
+    <transitions nonHolding="0"/>
+</global_options>

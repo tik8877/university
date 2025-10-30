@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма с валидацией</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <form id="advancedForm">
+        <label>Логин*:
+            <input type="text" id="login" required>
+        </label>
+        
+        <label>Имя*:
+            <input type="text" id="name" required>
+        </label>
+        
+        <label>Пароль*:
+            <input type="password" id="password1" required>
+        </label>
+        
+        <label>Повторите пароль*:
+            <input type="password" id="password2" required>
+        </label>
+        
+        <label>Email:
+            <input type="text" id="email" required>
+        </label>
+        
+        <label>Дата рождения:
+            <input type="date" id="birthDate">
+        </label>
+        
+        <label>Университет:
+            <select id="university">
+                <option value="none">-- Выберите --</option>
+                <option value="msu">КУБГУ</option>
+                <option value="spbu">КУБГТУ</option>
+                <option value="urfu">КУБГАУ</option>
+            </select>
+        </label>
+        
+        <fieldset>
+            <legend>Пол:</legend>
+            <label><input type="radio" name="gender" value="male"> Мужской</label>
+            <label><input type="radio" name="gender" value="female"> Женский</label>
+            <label><input type="radio" name="gender" value="none"> Секрет</label>
+        </fieldset>
+        
+        <label>О себе*:
+            <textarea id="about" required></textarea>
+        </label>
+        
+        <label>Навыки*:
+            <textarea id="skills" required></textarea>
+        </label>
+        
+        <label>Опыт работы:
+            <input type="number" id="experience" min="0" max="99">
+        </label>
+        
+        <button type="submit">Отправить</button>
+    </form>
+    <div id="formErrors"></div>
+
+    <script src="JS.js"></script>
+</body>
+</html>

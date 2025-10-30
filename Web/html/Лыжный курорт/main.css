@@ -1,0 +1,536 @@
+.navi{
+  display: flex;
+  justify-content: left;
+}
+
+ul.nav{
+  padding-left: 0px;
+  list-style: none;
+  margin: auto;
+}
+.nav li { 
+  float: left;
+  margin-right: 5px;
+}
+ul.nav a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 1px solid #edece9;
+  color: rgb(107, 107, 107);
+  text-decoration: none;
+  font-family: 'OpenSans', sans-serif;
+  font-size: 15px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+}
+ul.nav a:hover{
+  background: #191817;
+  color: #fff;
+}
+
+
+
+/* Замените на путь к */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.hero {
+    background-image: url('images/4040e079b0bab3248bed197c8f23c7be.jpeg'); /* Замените на путь к вашему изображению */
+    background-size: cover;
+    background-position: center;
+    color: rgb(42, 91, 176);
+    text-align: center;
+    padding: 200px 50px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.hero p {
+    font-size: 24px;
+    margin-bottom: 40px;
+    text-align: left; 
+}
+
+.order-form {
+    background-color: rgb(248, 248, 248);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    display: inline-block;
+}
+
+.order-form h2 {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.order-form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.order-form button {
+    padding: 10px 20px;
+    background-color: #7fa6ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-form button:hover {
+    background-color: #8cb4df;
+}
+/* Медиа-запросы для адаптивности */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .order-form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .order-form h2 {
+        font-size: 24px;
+    }
+
+    .order-form input {
+        padding: 8px;
+    }
+
+    .order-form button {
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .order-form h2 {
+        font-size: 20px;
+    }
+
+    .order-form input {
+        padding: 6px;
+    }
+
+    .order-form button {
+        padding: 6px 12px;
+    }
+}
+/* style.css */
+
+
+body {
+    font-family: sans-serif; /* или любой другой шрифт */
+    background-color: #f0f0f0; /* Светло-серый фон */
+    margin: 0;
+    padding: 0;
+}
+
+.services {
+    max-width: 960px; /* Максимальная ширина секции */
+    width: 100%; /* Ширина будет адаптироваться */
+    margin: 50px auto; /* Отступы сверху и снизу, автоматическое выравнивание по центру */
+    background-color: #f2f0ee;  /*  Фон секции как на картинке */
+    padding: 20px;
+    overflow: hidden; /*  Чтобы дочерние блоки не вылезали */
+    display: flex; /* Используем flexbox для гибкой вёрстки */
+    flex-wrap: wrap; /* Разрешаем перенос блоков на новую строку */
+    justify-content: space-between; /* Равномерное распределение блоков */
+}
+
+.service {
+    width: 30%; /* Каждый блок занимает 30% ширины контейнера services */
+    text-align: center;
+    padding: 10px; /*  Дополнительные отступы внутри каждого блока */
+    box-sizing: border-box; /*  Учитываем padding в ширине блока */
+    margin-bottom: 20px; /* Отступ между блоками */
+}
+
+.service-number {
+    font-size: 4em; /* Размер номера */
+    color: #ddd;  /*  Светло-серый цвет */
+    margin-bottom: 10px;
+    font-weight: normal; /* Убираем жирное начертание */
+    display: block; /* Делаем элементом блочным */
+}
+
+.service-title {
+    font-size: 1.5em; /* Размер заголовка */
+    color: #555; /*  Темно-серый цвет */
+    margin-bottom: 15px;
+    display: block; /* Делаем элементом блочным */
+}
+
+.service-description {
+    font-size: 0.9em; /* Размер описания */
+    color: #777;  /*  Серый цвет */
+    line-height: 1.4; /*  Межстрочный интервал */
+    display: block; /* Делаем элементом блочным */
+}
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 768px) {
+    .service {
+        width: 48%; /* На экранах меньше 768px блоки занимают почти половину ширины */
+    }
+}
+
+@media (max-width: 480px) {
+    .service {
+        width: 100%; /* На экранах меньше 480px блоки занимают всю ширину */
+    }
+}
+
+/* style.css */
+
+body {
+    font-family: sans-serif;
+    margin: 0; /* Убираем отступы у body */
+    background-color: #f0f0f0; /*  Задайте цвет фона страницы */
+  }
+  
+  .winter-hero {
+    max-width: 100%; /* Занимает всю ширину родителя */
+    margin: 0; /* Убираем отступы у .winter-hero */
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    overflow: hidden;
+    padding: 0; /* Убираем внутренние отступы */
+    box-sizing: border-box;
+  }
+  
+  .winter-hero-top {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin: 0; /* Убираем отступы у .winter-hero-top */
+    padding: 0; /* Убираем отступы внутри .winter-hero-top */
+    box-sizing: border-box;
+  }
+  
+  .winter-hero-item {
+    position: relative;
+    width: 33.33%; /* Занимает треть ширины */
+    height: 350px; /* Увеличили высоту, чтобы занять больше места */
+    background-size: cover;
+    background-position: center;
+    border-radius: 0; /* Убираем скругление углов */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 20px;
+  }
+  
+  .winter-hero-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 0; /* Убираем скругление углов у затемнения */
+    pointer-events: none;
+  }
+  
+  .winter-hero-item-content {
+    position: relative;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 1;
+  }
+  
+  .winter-hero-item-title {
+    font-size: 1.2em;
+    margin-bottom: 0.3em;
+  }
+  
+  .winter-hero-item-subtitle {
+    font-size: 0.9em;
+  }
+  
+  .winter-hero-bottom {
+    background-image: url('images/0e9966edd5df7cc9329f07e1fda03a17.jpeg'); /* Замените на свой фон */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 400px; /* Оставьте отступы, чтобы текст не прилегал к краям */
+    box-sizing: border-box;
+    border-radius: 0; /* Убираем скругление углов */
+    min-height: 1000px;
+  }
+  
+  .winter-hero-bottom h1 {
+    font-size: 3.5em;
+    margin-bottom: 0.3em;
+  }
+  
+  .winter-hero-bottom h2 {
+    font-size: 1.8em;
+    margin-bottom: 0.8em;
+  }
+  
+  .winter-hero-bottom p {
+    font-size: 1em;
+    line-height: 1.4;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  /* Адаптация для мобильных устройств */
+  @media (max-width: 768px) {
+    .winter-hero-top {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .winter-hero-item {
+      width: 100%;
+      height: 200px; /*  Подберите высоту */
+    }
+  
+    .winter-hero-bottom {
+      padding: 50px; /*  Оставьте отступы для читаемости */
+    }
+  }
+
+  /*wjinc*/
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.regions {
+    display: grid; /* Устанавливаем сетку */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Создаем колонки */
+    gap: 10px; /* Отступ между элементами */
+    padding: 0; /* Убираем верхний отступ */
+    box-sizing: border-box;
+}
+
+.region {
+    height: 300px; /* Фиксированная высота */
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 0; /* Убираем скругление углов */
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Затемнение фона за текстом для читабельности */
+.region span {
+    position: absolute; /* Абсолютное позиционирование */
+    top: 50%; /* Вертикальное центрирование */
+    left: 50%; /* Горизонтальное центрирование */
+    transform: translate(-50%, -50%); /* Сдвигаем на пол-ширины/высоты */
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    text-align: center;
+    white-space: nowrap; /* Запрещаем перенос текста */
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .regions {
+        padding: 10px; /* Уменьшаем отступы на мобильных */
+    }
+
+    .region {
+        height: 200px; /* Высота для мобильных устройств */
+    }
+
+    .region span {
+        font-size: 16px; /* Размер шрифта для мобильных устройств */
+    }
+}
+
+
+    /* Адывщомтзыщм */
+
+    body {
+        font-family: Arial, sans-serif; /* Замените на нужный шрифт */
+        margin: 0;
+        background-color: #f2f0ee; /* Светло-серый фон */
+      }
+      
+      .ski-options {
+        padding: 30px;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      
+      .ski-options h2 {
+        font-size: 1.5em; /* Размер заголовка */
+        color: #555;
+        margin-bottom: 20px;
+        font-family: Georgia, serif; /* Замените на нужный шрифт */
+      }
+      
+      .ski-options-container {
+        width: 80%; /*  Задаем ширину контейнера */
+        margin: 0 auto; /* Центрируем */
+        overflow: hidden; /*  Предотвращаем вылезание float */
+        box-sizing: border-box; /* Учитываем padding и border */
+      }
+      
+      .ski-option {
+        float: left; /* Используем float для блочной верстки */
+        width: 33.33%; /* 3 блока в строку */
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+      }
+      
+      .ski-option-icon {
+        font-size: 3em; /* Размер иконки */
+        color: #888;
+        margin-bottom: 10px;
+      }
+      
+      .ski-option-title {
+        font-size: 1.2em; /* Размер заголовка блока */
+        color: #666;
+        margin-bottom: 10px;
+        font-family: Georgia, serif; /* Замените на нужный шрифт */
+      }
+      
+      .ski-option-description {
+        font-size: 0.9em; /* Размер описания блока */
+        color: #777;
+        line-height: 1.4;
+      }
+      
+      /* Адаптивность */
+      @media (max-width: 768px) {
+        .ski-option {
+          width: 50%; /* 2 блока в строку на мобильных */
+        }
+        .ski-options-container {
+            width: 95%;
+        }
+      }
+
+          /* Ацщутохцутшцжфвлсд */
+
+          body {
+            font-family: sans-serif;
+            margin: 0;
+          }
+          
+          .main-content {
+            width: 100%;
+            overflow: hidden; /* Обрезаем выходящий контент */
+          }
+          
+          /* Верхнее изображение */
+          .top-image {
+            background-image: url("images/fd769258cc6227ab88756cb7c858f627.jpeg"); /*  Замените URL на ваш */
+            height: 400px; /* Подберите высоту */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 50px;
+            box-sizing: border-box;
+            font-size: 1.5em; /* Размер текста */
+          }
+          
+          .top-image h1 {
+            font-size: 1.8em;
+            font-weight: normal; /* Уберем жирный шрифт */
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Тень для текста */
+          }
+          
+          /* Нижние изображения */
+          .bottom-images {
+            width: 100%;
+            overflow: hidden; /* Предотвращает "вылезание" float */
+          }
+          
+          .bottom-image {
+            float: left; /* Выравниваем по левому краю */
+            width: 50%; /* Половина ширины */
+            height: 400px; /* Задайте высоту */
+            background-size: cover;
+            background-position: center;
+            color: black;
+            box-sizing: border-box;
+            padding: 30px; /* Для размещения текста */
+            text-align: left;
+            font-family: Georgia, serif;
+            font-size: 0.9em;
+            line-height: 1.6;
+            background-color: #f2f0ee; /* Фон как на картинке */
+          }
+          
+          .bottom-image.left {
+            background-image: url("images/9fcce00ece2c964efc8a8c3a1b8d69b8.jpeg"); /* Замените URL на ваш */
+            background-color: #f2f0ee;
+          }
+          
+          .bottom-image.right {
+            background-image: url("images/2cc8d440e3c54d2058876c77aa78bda0.jpeg"); /* Замените URL на ваш */
+            background-color: #f2f0ee;
+          }
+          
+          /* Стили для информационных блоков */
+          .info-block {
+            margin-bottom: 20px; /* Отступы между блоками */
+          }
+          
+          /* Адаптивность */
+          @media (max-width: 768px) {
+            .bottom-image {
+              width: 100%;
+              height: 300px;
+            }
+          
+            .main-content h1 {
+              font-size: 1.3em;
+            }
+          }
