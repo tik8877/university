@@ -1,0 +1,27 @@
+# Кладётся в корень репозитория КАЖДОГО студента (проще всего — включить
+# в initialize_with_readme на этапе create_repos.py, или отдельным коммитом
+# push-нуть один и тот же файл во все репозитории).
+
+image: registry.example.local/course/ci-image:latest   # ваш собранный docker/Dockerfile
+
+stages:
+  - check
+  - test
+
+check_commit_count:
+  stage: check
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+  script:
+    - chmod +x ci/check_commits.sh
+    - ./ci/check_commits.sh
+
+lab2_autotests:
+  stage: test
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+      changes:
+        - "lab2/**/*"
+  script:
+    - cd lab2 && bundle install --path vendor/bundle
+    - bundle exec rspec spec/lab2_spec.rb
